@@ -1,0 +1,36 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.app__header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 20px 0 16px;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 24px;
+}
+
+.app__header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  cursor: pointer;
+  letter-spacing: -0.5px;
+}
+
+.app__header h1:hover {
+  color: #2196f3;
+}
+
+.app__subtitle {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.app__main {
+  min-height: 400px;
+}

@@ -1,0 +1,103 @@
+.workflow-form h2 {
+  margin-top: 12px;
+}
+
+.workflow-form__field {
+  margin-bottom: 12px;
+}
+
+.workflow-form__field label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.workflow-form__field input[type="text"],
+.workflow-form__field textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.workflow-form__field input:focus,
+.workflow-form__field textarea:focus {
+  outline: none;
+  border-color: #2196f3;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.15);
+}
+
+.workflow-form__steps-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0 12px;
+}
+
+.workflow-form__steps-header h3 {
+  margin: 0;
+}
+
+.workflow-form__step {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: #fafafa;
+}
+
+.workflow-form__step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.workflow-form__step-num {
+  font-weight: 700;
+  color: #2196f3;
+}
+
+.workflow-form__step-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+}
+
+.workflow-form__step-fields .workflow-form__field:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.workflow-form__step-fields .workflow-form__field:nth-child(4) {
+  grid-column: 1 / -1;
+}
+
+.workflow-form__deps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.workflow-form__dep-check {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #333;
+  cursor: pointer;
+}
+
+.workflow-form__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}

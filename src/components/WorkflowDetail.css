@@ -1,0 +1,43 @@
+.workflow-detail__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 12px;
+  margin-bottom: 24px;
+}
+
+.workflow-detail__header h2 {
+  margin: 0 0 4px;
+}
+
+.workflow-detail__desc {
+  margin: 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.workflow-detail__actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.workflow-detail__plan {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.workflow-detail__group {
+  border-left: 3px solid #2196f3;
+  padding-left: 16px;
+}
+
+.workflow-detail__group-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #2196f3;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}

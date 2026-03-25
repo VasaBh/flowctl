@@ -1,0 +1,54 @@
+.workflow-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.workflow-list__header h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.workflow-list__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.workflow-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 20px;
+  background: #fff;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+
+.workflow-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.workflow-card__name {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.workflow-card__desc {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.workflow-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.workflow-card__steps {
+  font-size: 0.85rem;
+  color: #888;
+}
